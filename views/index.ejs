@@ -1,0 +1,39 @@
+<!DOCTYPE html> 
+<html>
+<head>
+  <title>Anketa</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>Nejoblíbenější předmět</h1>
+
+<form action="/submit" method="POST">
+
+  <h3>Informace o uživateli</h3>
+
+  <input type="text" name="firstName" placeholder="Jméno" required><br><br>
+  <input type="text" name="lastName" placeholder="Příjmení" required><br><br>
+
+  <label>Oblíbený předmět:</label><br>
+  <select name="subject" required>
+    <option value="Programové vybavení">Programové vybavení</option>
+    <option value="Elektrotechnika">Elektrotechnika</option>
+    <option value="Počítačové sítě">Počítačové sítě</option>
+    <option value="Počítačová grafika">Počítačová grafika</option>
+    <option value="Programování počítačů">Programování počítačů</option>
+    <option value="Hardware">Hardware</option>
+    
+  </select><br><br>
+
+  <label>Proč tento předmět?</label><br>
+  <textarea name="subjectReason" required></textarea><br><br>
+
+  <hr>
+  <button type="submit">Odeslat</button>
+</form>
+
+<a href="/results">Zobrazit výsledky</a>
+
+</body>
+</html>

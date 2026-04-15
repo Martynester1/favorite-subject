@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>Graf oblíbených předmětů</h1>
+<canvas id="chart"></canvas>
+
+<script>
+  const subjectStats = JSON.parse('<%- JSON.stringify(subjectStats) %>');
+</script>
+
+<script src="/chart.js"></script>
+<hr>
+
+<h2>Odpovědi uživatelů</h2>
+
+
+<input type="text" id="search" placeholder="Hledat..." onkeyup="filterResponses()">
+<p></p>
+
+<% responses.forEach(r => { %>
+  <div class="response">
+    <strong><%= r.firstName %> <%= r.lastName %></strong><br>
+    <strong>Předmět:</strong> <%= r.subject %><br>
+    <strong>Důvod:</strong> <%= r.subjectReason %><br>
+    <strong>Čas:</strong> <%= new Date(r.timestamp).toLocaleString() %>
+  </div><p></p>
+<% }) %>
+
+<a href="/">Zpět na anketu</a>
+
+<script>
+function filterResponses() {
+  const input = document.getElementById("search").value.toLowerCase();
+  const responses = document.querySelectorAll(".response");
+
+  responses.forEach(r => {
+    const text = r.innerText.toLowerCase();
+
+    if (text.includes(input)) {
+      r.style.display = "";
+    } else {
+      r.style.display = "none";
+    }
+  });
+}
+</script>
+</body>
+</html>

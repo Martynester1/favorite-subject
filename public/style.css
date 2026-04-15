@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  background: #adadad;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(16, 92, 16); 
+}
+h2 {
+    color: rgb(16, 92, 16); 
+}
+
+form {
+  background: #f8f8f8;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  background: rgb(16, 92, 16);
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+a {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+div {
+    padding: 10px;
+    background: #f8f8f8;
+    border-radius: 5px;
+}
+
+canvas {
+    background: #f8f8f8;
+    border-radius: 5px;
+    padding: 1px;
+    
+}
+
+
+
